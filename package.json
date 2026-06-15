@@ -1,0 +1,10 @@
+{
+  "name": "micalateia",
+  "version": "1.0.0",
+  "description": "Bot Micalatéia - Raspberry Pi",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
